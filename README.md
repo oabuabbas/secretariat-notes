@@ -2,9 +2,9 @@
 
 A Claude skill for small coordination teams, such as NGO networks, associations and student branches. It writes up meetings and drafts the member bulletin, and it checks for personal data before anything is shared.
 
-[![Watch the demo](demo/poster.png)](demo/secretariat-notes-demo.mp4)
+[![Watch the demo](demo/poster.png)](https://oabuabbas.github.io/secretariat-notes/)
 
-**[Watch the demo (76 seconds, no sound)](demo/secretariat-notes-demo.mp4)**
+**[Watch the demo (76 seconds, no sound)](https://oabuabbas.github.io/secretariat-notes/)**
 
 The demo is an illustrated walkthrough. All names, organisations and links in it are invented.
 
