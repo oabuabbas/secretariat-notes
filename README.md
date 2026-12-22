@@ -48,4 +48,4 @@ This page shows what the tool does. The skill instructions and the script are pr
 
 ## Author
 
-Omar Abu Abbass. Built with Claude Code.
+Omar Abu Abbass
